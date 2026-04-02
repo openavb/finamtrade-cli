@@ -1,0 +1,1 @@
+# finamtrade-cli
